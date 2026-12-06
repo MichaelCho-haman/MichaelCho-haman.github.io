@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.squallhill",
+      "sha256_cert_fingerprints": [
+        "87:2A:F7:3F:C6:EA:62:DB:8B:8D:8D:FA:39:82:24:17:94:B6:2A:73:14:A5:E9:C5:2C:B0:7F:6F:19:AF:28:A1",
+        "6F:17:9D:2E:CB:63:FF:8E:60:B4:82:BF:70:1D:C5:9F:73:87:11:03:A0:87:26:2E:60:75:D6:02:B7:F0:CB:33"
+      ]
+    }
+  }
+]
